@@ -3,8 +3,11 @@ Welcome to your new dbt project!
 ### Using the starter project
 
 Try running the following commands:
-- dbt run
-- dbt test
+- dbt run --profiles-dir .
+- dbt test --profiles-dir .
+
+## specify a different profiles.yml file location
+- --profiles-dir . tells dbt to look for your profiles.yml file in the current directory. This is useful if you don't want to set up a global profiles.yml file.
 
 
 ### Resources:
