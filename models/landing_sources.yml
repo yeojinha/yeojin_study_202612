@@ -6,6 +6,42 @@ sources:
     schema: landing
     tables:
       - name: orders
+        config:
+          freshness:
+            warn_after:
+              count: 365
+              period: day
+            error_after:
+              count: 3600
+              period: day
+          loaded_at_field: created_at
       - name: products
+        config:
+          freshness:
+            warn_after:
+              count: 365
+              period: day
+            error_after:
+              count: 3600
+              period: day
+          loaded_at_field: created_at
       - name: reviews
+        config:
+          freshness:
+            warn_after:
+              count: 365
+              period: day
+            error_after:
+              count: 3600
+              period: day
+          loaded_at_field: created_at
       - name: users
+        config:
+          freshness:
+            warn_after:
+              count: 365
+              period: day
+            error_after:
+              count: 3600
+              period: day
+          loaded_at_field: created_at
